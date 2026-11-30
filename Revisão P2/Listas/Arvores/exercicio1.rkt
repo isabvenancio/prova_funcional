@@ -16,7 +16,7 @@
 
 (define (quant-nos-arv t)
     (cond
-        [(empty? t) 0]
+        [(empty? t) 0] ;Árvore vazia não tem folhas, então soma 0
         [else (add1 (+ (quant-nos-arv (no-esq t)) (quant-nos-arv (no-dir t))))]))
         ;;verifica se a arvore é vazia, senao conta o no atual e chama a função para contar todos os nós da subarvorea esquerda e dps da direita
 
